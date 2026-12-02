@@ -1,0 +1,2 @@
+# Preserve canonical source bytes on Windows and Linux.
+data/*.csv -text

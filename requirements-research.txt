@@ -1,0 +1,11 @@
+duckdb>=1.4,<2
+numpy>=1.26,<3
+scipy>=1.12,<2
+scikit-learn>=1.4,<2
+hmmlearn>=0.3.3,<0.4
+pandas>=2.2,<4
+pyarrow>=17,<25
+PyYAML>=6,<7
+tzdata>=2025.1
+streamlit>=1.45,<2
+plotly>=6,<7
