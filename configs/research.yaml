@@ -1,0 +1,24 @@
+# Historical pilot. Freeze these settings before inspecting held-out outcomes.
+symbols: [EURUSD, GBPUSD, USDCAD, USDCHF, USDJPY, USOIL, XAGUSD, XAUUSD]
+seed: 47
+block_size: 12
+max_iter: 80
+restarts: 2
+confidence: 0.7
+initial_cash: 10000
+step: 0.005
+levels: 5
+order_fraction: 0.1
+fee_rate: 0.0002
+fee_sensitivity: 0.0004
+train_bars: 2400
+# These windows are disjoint; each validation segment precedes its test.
+folds:
+  - id: pilot-2024
+    train_end: "2024-02-01"
+    test_start: "2024-02-15"
+    test_end: "2024-03-01"
+  - id: final-2025
+    train_end: "2025-02-01"
+    test_start: "2025-02-15"
+    test_end: "2025-03-01"

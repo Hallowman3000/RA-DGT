@@ -1,0 +1,20 @@
+# Separate follow-up after the training-only EURUSD convergence probe.
+symbols: [EURUSD, GBPUSD, USDCAD, USDCHF, USDJPY, USOIL, XAGUSD, XAUUSD]
+seed: 47
+block_size: 12
+max_iter: 600
+restarts: 2
+confidence: 0.7
+initial_cash: 10000
+step: 0.005
+levels: 5
+order_fraction: 0.1
+fee_rate: 0.0002
+fee_sensitivity: 0.0004
+train_bars: 2400
+# This holdout was not run in the original pilot. All other settings are fixed.
+folds:
+  - id: followup-2026
+    train_end: "2026-02-01"
+    test_start: "2026-02-15"
+    test_end: "2026-03-01"
