@@ -1,0 +1,25 @@
+papers:
+  - file: "2007.14874v1.pdf"
+    title: "Detecting bearish and bullish markets in financial time series using hierarchical hidden Markov models"
+    authors:
+      - "Lennart Oelschläger"
+      - "Timo Adam"
+    date: "2020-07-30"
+    arxiv_id: "arXiv:2007.14874v1 [stat.ME]"
+    topics:
+      - "Hierarchical Hidden Markov Models (HHMM)"
+      - "Market Regime Detection"
+      - "Financial Time Series (DAX, S&P 500)"
+
+  - file: "2506.11921v1.pdf"
+    title: "Dynamic Grid Trading Strategy: From Zero Expectation to Market Outperformance"
+    authors:
+      - "Kai-Yuan Chen"
+      - "Kai-Hsin Chen"
+      - "Jyh-Shing Roger Jang"
+    date: "2025-06-13"
+    arxiv_id: "arXiv:2506.11921v1 [q-fin.TR]"
+    topics:
+      - "Cryptocurrency Trading (BTC, ETH)"
+      - "Dynamic Grid Trading (DGT)"
+      - "Algorithmic Backtesting"
